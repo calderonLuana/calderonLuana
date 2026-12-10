@@ -8,7 +8,7 @@
 📚 Estudiante de Licenciatura en Informática  
 🔎 Abierta a oportunidades como Full Stack Developer Jr.
 
-[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](mailto:calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana6)
+[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](mailto:calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana)
 
 </div>
 
