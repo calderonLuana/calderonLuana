@@ -1,20 +1,14 @@
- <div align="center">
+<div align="center">
 
-# Hola a todos y todas! Soy Luana Calderón 👋
+# ¡Hola a todos y todas! Soy Luana Calderón 👋
 
 ### Full Stack Developer Jr. | JavaScript · React · Node.js
-
-Técnica Universitaria en Programación y estudiante de la Licenciatura en Informática en la Universidad Nacional de Hurlingham.
-
-Me interesa el desarrollo de aplicaciones web, tanto frontend como backend. Disfruto aprender nuevas tecnologías, resolver problemas y construir soluciones funcionales.
 
 🎓 Técnica Universitaria en Programación  
 📚 Estudiante de Licenciatura en Informática  
 🔎 Abierta a oportunidades como Full Stack Developer Jr.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mi_perfil-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/luanabelencalderon/)
-[![Email](https://img.shields.io/badge/Email-Contactarme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:calderonluana6@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Mi_perfil-181717?style=for-the-badge&logo=github)](https://github.com/calderonLuana6)
+[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](mailto:calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana6)
 
 </div>
 
@@ -66,17 +60,21 @@ Me considero una persona organizada, comprometida y con interés en seguir apren
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
 
-## Proyectos destacados
+## Proyectos
 
 ### [OpinIA](https://github.com/calderonLuana/opinia)
+
+<sub>Estado: Finalizado</sub>
 
 Aplicación web full stack desarrollada individualmente para analizar opiniones y comentarios de clientes mediante inteligencia artificial.
 
 Integra autenticación de usuarios, importación de opiniones, análisis de sentimientos, visualización de estadísticas, almacenamiento de resultados y envío automatizado de informes.
 
-**Tecnologías:** React · Vite · Node.js · Express · Supabase · Gemini API · Make.
+**Tecnologías: React · Vite · Node.js · Express · Supabase · Gemini API · Make.**
 
 ### Sistema de Salud
+
+<sub>Estado: En desarrollo</sub>
 
 Plataforma web full stack de gestión administrativa y asistencial para una obra social.
 
@@ -84,21 +82,4 @@ Permite gestionar afiliados, grupos familiares, prestadores, centros médicos, a
 
 El proyecto tuvo un origen grupal y esta versión fue posteriormente integrada, ampliada y mantenida por mí.
 
-**Tecnologías:** React · Node.js · Express · Sequelize · MySQL.
-
-## Formación académica
-
-- **Licenciatura en Informática** — Universidad Nacional de Hurlingham (en curso).
-- **Tecnicatura Universitaria en Programación** — Universidad Nacional de Hurlingham.
-- **Técnica en Informática Profesional y Personal** — Colegio Monseñor Tomás Solari.
-
-## Idiomas
-
-- Español: nativo.
-- Inglés: intermedio.
-
----
-
-<div align="center">
-
-</div>
+**Tecnologías: React · Node.js · Express · Sequelize · MySQL.**
