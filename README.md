@@ -8,7 +8,7 @@
 📚 Estudiante de Licenciatura en Informática  
 🔎 Abierta a oportunidades como Full Stack Developer Jr.
 
-[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](mailto:calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana)
+[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana)
 
 </div>
 
@@ -62,7 +62,7 @@ Me considero una persona organizada, comprometida y con interés en seguir apren
 
 ## Proyectos
 
-### [OpinIA](https://github.com/calderonLuana/opinia)
+### [OpinIA · Análisis inteligente de opiniones con IA](https://github.com/calderonLuana/opinia)
 
 <sub>Estado: Finalizado</sub>
 
