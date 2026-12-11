@@ -7,7 +7,7 @@
 🎓 Técnica Universitaria en Programación  
 📚 Estudiante de Licenciatura en Informática  
 
-[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana)
+[LinkedIn](https://www.linkedin.com/in/luanabelencalderon/) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=calderonluana6@gmail.com) · [GitHub](https://github.com/calderonLuana?tab=repositories)
 
 </div>
 
